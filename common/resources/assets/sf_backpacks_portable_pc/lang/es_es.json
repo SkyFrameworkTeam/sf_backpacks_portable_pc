@@ -1,0 +1,11 @@
+{
+  "item.sf_backpacks_portable_pc.portable_pc_upgrade": "Mejora de PC portátil",
+  "item.sf_backpacks_portable_pc.portable_pc_upgrade.tooltip": "Abre el PC de Cobblemon desde la mochila, o con su tecla (Controles → Sophisticated Backpacks) mientras la llevas.",
+  "gui.sf_backpacks_portable_pc.tab": "PC",
+  "gui.sf_backpacks_portable_pc.tab.tooltip": "PC portátil",
+  "gui.sf_backpacks_portable_pc.open": "Abrir PC",
+  "key.sf_backpacks_portable_pc.open_pc": "Abrir PC portátil (mejora de mochila)",
+  "message.sf_backpacks_portable_pc.no_upgrade": "Necesitas llevar una mochila con la mejora de PC portátil.",
+  "message.sf_backpacks_portable_pc.placed_disabled": "Solo puedes abrir el PC llevando la mochila encima.",
+  "message.sf_backpacks_portable_pc.in_battle": "No puedes abrir el PC durante un combate."
+}

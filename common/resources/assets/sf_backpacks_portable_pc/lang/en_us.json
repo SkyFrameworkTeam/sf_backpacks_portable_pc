@@ -1,0 +1,11 @@
+{
+  "item.sf_backpacks_portable_pc.portable_pc_upgrade": "Portable PC Upgrade",
+  "item.sf_backpacks_portable_pc.portable_pc_upgrade.tooltip": "Opens your Cobblemon PC from the backpack, or with its key (Controls → Sophisticated Backpacks) while you carry it.",
+  "gui.sf_backpacks_portable_pc.tab": "PC",
+  "gui.sf_backpacks_portable_pc.tab.tooltip": "Portable PC",
+  "gui.sf_backpacks_portable_pc.open": "Open PC",
+  "key.sf_backpacks_portable_pc.open_pc": "Open Portable PC (backpack upgrade)",
+  "message.sf_backpacks_portable_pc.no_upgrade": "You need to carry a backpack with the Portable PC Upgrade.",
+  "message.sf_backpacks_portable_pc.placed_disabled": "You can only open the PC while carrying the backpack.",
+  "message.sf_backpacks_portable_pc.in_battle": "You can't open the PC during a battle."
+}
