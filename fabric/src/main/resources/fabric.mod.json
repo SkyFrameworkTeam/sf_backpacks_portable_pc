@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "sf_backpacks_portable_pc",
+  "version": "${version}",
+  "name": "Sophisticated Backpacks: Portable PC",
+  "description": "Mejora para Sophisticated Backpacks: abre el PC de Cobblemon desde la mochila o con una tecla mientras la llevas.",
+  "authors": [
+    "SkyFramework"
+  ],
+  "license": "GPL-3.0-only",
+  "icon": "assets/sf_backpacks_portable_pc/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.skyframework.backpacksportablepc.PortablePcFabric"
+    ],
+    "client": [
+      "com.skyframework.backpacksportablepc.client.PortablePcFabricClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "fabric-api": "*",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "cobblemon": ">=1.7.0",
+    "sophisticatedbackpacks": ">=1.21.1-3.23.4",
+    "sophisticatedcore": ">=1.21.1-1.2.9"
+  }
+}
