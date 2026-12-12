@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "sf_backpacks_portable_pc:item/portable_pc_upgrade"
+  }
+}
